@@ -43,10 +43,10 @@ export default function HomePage() {
       <div id="product" data-webild-section="ProductBestsellerTrack" data-webild-section-id="ProductBestsellerTrack-1" data-section="product" data-scene>
         <ProductBestsellerTrack
           label="/Daily selections"
-          title="Fresh from the hearth"
+          title="Baked this morning"
           items={[
             {
-              name: "Buttery Croissant",
+              name: "/ALMOND CROISSANT",
               price: "$4.50",
               imageSrc: "https://img.b2bpic.net/free-photo/heap-golden-confetti_23-2147754490.jpg",
               imageAlt: "Heap of golden confetti"
