@@ -24,8 +24,8 @@ export default function HomePage() {
 
       <div id="hero" data-webild-section="HeroWordmarkWindow" data-webild-section-id="HeroWordmarkWindow-1" data-section="hero" data-scene>
         <HeroWordmarkWindow
-          title="Sunrise Crumb"
-          description="Slow-fermented grains baked fresh daily for honest artisan breads in Denver."
+          title="Bread worth waking up for"
+          description="Fresh loaves every morning QA one"
           imageSrc="https://img.b2bpic.net/free-photo/fresh-artisan-sourdough-bread-cutting-board-closeup-vertical-frame-with-copy-space_166373-2969.jpg"
           imageAlt="freshly baked sourdough bread loaf"
           leftLabel="/Denver, Colorado"
